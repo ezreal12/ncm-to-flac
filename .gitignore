@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 샘플 음원 (용량 큼)
+ncms/
+ncmc/
+
+# 임시 출력
+/tmp/
+
+# 환경 설정 (민감 정보 없지만 로컬 전용)
+.mcp.json
+.claudeignore
